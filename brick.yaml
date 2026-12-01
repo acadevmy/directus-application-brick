@@ -1,7 +1,7 @@
 name: directus_application_brick
-description: A brick for setting up a Directus application.
+description: A Directus application whose schema, configuration and migrations live in git.
 repository: https://github.com/acadevmy/directus-application-brick
-version: 0.1.3
+version: 0.2.0
 
 environment:
   mason: 0.1.0-dev.57
@@ -10,10 +10,10 @@ vars:
   applicationName:
     type: string
     description: The Application Name
-    default: backend
+    default: cms
     prompt: What is the name of this Directus application?
   port:
     type: number
     description: Port to listen on.
     prompt: Which port do you want to use for this application?
-    default: 8000
+    default: 8055

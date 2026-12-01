@@ -1,0 +1,12 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "Directus: dev", "type": "shell", "command": "corepack pnpm dev", "isBackground": true, "problemMatcher": [] },
+    { "label": "Directus: export schema and configuration", "type": "shell", "command": "corepack pnpm schema:export", "problemMatcher": [] },
+    { "label": "Directus: new migration", "type": "shell", "command": "corepack pnpm migration:new ${input:migrationName}", "problemMatcher": [] },
+    { "label": "Directus: export sample data", "type": "shell", "command": "corepack pnpm data:export", "problemMatcher": [] }
+  ],
+  "inputs": [
+    { "id": "migrationName", "type": "promptString", "description": "What the migration does, in a few words" }
+  ]
+}
