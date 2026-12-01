@@ -1,0 +1,12 @@
+# Read by Docker for this Dockerfile, whatever the build context.
+**/node_modules
+**/.git
+**/.nx
+**/dist
+**/database
+**/uploads
+**/coverage
+# Plain values and the vault login stay out: the image gets .env.vault only.
+**/.env
+**/.env.*
+!.env.vault

@@ -1,0 +1,22 @@
+{
+  "name": "{{applicationName.paramCase()}}-extensions",
+  "description": "The extensions of this Directus: hooks, endpoints, interfaces and the like, in one bundle.",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "directus:extension": {
+    "type": "bundle",
+    "host": "^11.0.0",
+    "path": {
+      "app": "dist/app.js",
+      "api": "dist/api.js"
+    },
+    "entries": [
+      {
+        "type": "endpoint",
+        "name": "{{applicationName.paramCase()}}",
+        "source": "src/info.ts"
+      }
+    ]
+  }
+}

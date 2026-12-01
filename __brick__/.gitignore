@@ -1,0 +1,13 @@
+node_modules
+/extensions/*/dist
+/coverage
+
+# Local Directus: the database and the uploaded files of this machine
+/database
+/uploads
+
+# Directus reads a plain .env file before the encrypted ones: never create it
+.env
+
+.DS_Store
+*.log

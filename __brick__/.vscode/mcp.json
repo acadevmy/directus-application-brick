@@ -1,0 +1,14 @@
+{
+  // Directus' own MCP server, for coding agents: enable it in Settings → AI → MCP
+  // of the local Directus, then run `pnpm schema:export` so the team gets it too.
+  "servers": {
+    "directus": {
+      "type": "http",
+      "url": "http://localhost:{{port}}/mcp",
+      "headers": { "Authorization": "Bearer ${input:directusToken}" }
+    }
+  },
+  "inputs": [
+    { "id": "directusToken", "type": "promptString", "description": "A Directus access token (local: {{applicationName.constantCase()}}_ADMIN_TOKEN of the workspace .env)", "password": true }
+  ]
+}
